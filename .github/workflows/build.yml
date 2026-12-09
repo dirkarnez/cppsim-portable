@@ -1,0 +1,4 @@
+https://www.cppsim.com/InstallFiles/setup_cppsim5.exe
+
+start /wait .\setup_cppsim5.exe  /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /DIR=”x:\dirname”
+
