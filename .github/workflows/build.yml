@@ -19,7 +19,7 @@ jobs:
         run: curl https://www.cppsim.com/InstallFiles/setup_cppsim5.exe -L --output setup.exe
 
       - shell: cmd
-        run: start /wait .\setup.exe  /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /DIR=”%cd%\installation”
+        run: start /wait .\setup.exe  /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /DIR="%cd%\installation"
 
       - shell: bash
         run: ls -R
